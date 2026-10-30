@@ -36,6 +36,8 @@ import person as H          # noqa: E402
 import poses as PO         # noqa: E402
 import xray as X           # noqa: E402
 
+import utils.transport
+import utils.session
 # Тот же кадр, в котором охапка у жителя в руках: поза carry, кадр 0.
 POSE = ('carry', 0)
 
